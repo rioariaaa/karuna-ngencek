@@ -1,0 +1,360 @@
+{
+  "periode": "Nov 2026",
+  "update": "28 Nov 2026",
+  "tarif": {
+    "A": 200000,
+    "B": 150000
+  },
+  "data": [
+    {
+      "id": "11-01",
+      "nama": "Nisa",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "11-02",
+      "nama": "Rina",
+      "rt": "RT 11",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "11-03",
+      "nama": "Dian",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "11-04",
+      "nama": "Fauzi",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "11-05",
+      "nama": "Mega",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "11-06",
+      "nama": "Yuli",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "11-07",
+      "nama": "Joko",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "11-08",
+      "nama": "Cahyo",
+      "rt": "RT 11",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "11-09",
+      "nama": "Sri",
+      "rt": "RT 11",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "11-10",
+      "nama": "Eko",
+      "rt": "RT 11",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "11-11",
+      "nama": "Hasan",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "11-12",
+      "nama": "Adi",
+      "rt": "RT 11",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "11-13",
+      "nama": "Budi",
+      "rt": "RT 11",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "12-01",
+      "nama": "Sari",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-02",
+      "nama": "Dedi",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-03",
+      "nama": "Slamet",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-04",
+      "nama": "Bayu",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-05",
+      "nama": "Nadia",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-06",
+      "nama": "Nur",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-07",
+      "nama": "Siti",
+      "rt": "RT 12",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "12-08",
+      "nama": "Ratna",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "12-09",
+      "nama": "Retno",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-10",
+      "nama": "Dewi",
+      "rt": "RT 12",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "12-11",
+      "nama": "Taufik",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "12-12",
+      "nama": "Dono",
+      "rt": "RT 12",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "12-13",
+      "nama": "Wati",
+      "rt": "RT 12",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "13-01",
+      "nama": "Hadi",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-02",
+      "nama": "Bagus",
+      "rt": "RT 13",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "13-03",
+      "nama": "Farhan",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-04",
+      "nama": "Hendra",
+      "rt": "RT 13",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "13-05",
+      "nama": "Kiki",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-06",
+      "nama": "Bambang",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-07",
+      "nama": "Nina",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-08",
+      "nama": "Agus",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-09",
+      "nama": "Ahmad",
+      "rt": "RT 13",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "13-10",
+      "nama": "Fitri",
+      "rt": "RT 13",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "13-11",
+      "nama": "Ayu",
+      "rt": "RT 13",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "13-12",
+      "nama": "Anwar",
+      "rt": "RT 13",
+      "kategori": "A",
+      "status": "sudah"
+    },
+    {
+      "id": "14-01",
+      "nama": "Yusuf",
+      "rt": "RT 14",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "14-02",
+      "nama": "Tari",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-03",
+      "nama": "Putri",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "14-04",
+      "nama": "Rudi",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-05",
+      "nama": "Tono",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-06",
+      "nama": "Wulan",
+      "rt": "RT 14",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "14-07",
+      "nama": "Rizal",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-08",
+      "nama": "Indah",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "sudah"
+    },
+    {
+      "id": "14-09",
+      "nama": "Wahyu",
+      "rt": "RT 14",
+      "kategori": "A",
+      "status": "belum"
+    },
+    {
+      "id": "14-10",
+      "nama": "Maya",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-11",
+      "nama": "Ira",
+      "rt": "RT 14",
+      "kategori": "B",
+      "status": "belum"
+    },
+    {
+      "id": "14-12",
+      "nama": "Lina",
+      "rt": "RT 14",
+      "kategori": "A",
+      "status": "sudah"
+    }
+  ]
+}

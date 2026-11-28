@@ -1,0 +1,25 @@
+{
+  "daftar_notulen": [
+    {
+      "id": "rapat-261205",
+      "file": "data/notulen/rapat-261205.json",
+      "tanggal": "05 Des 2026",
+      "judul": "Rapat Rutin & Evaluasi Akhir Tahun",
+      "lokasi": "Balai Dusun Ngencek"
+    },
+    {
+      "id": "rapat-261214",
+      "file": "data/notulen/rapat-261214.json",
+      "tanggal": "14 Des 2026",
+      "judul": "Evaluasi Kerja Bakti Bersih Lingkungan",
+      "lokasi": "Titik Kumpul Balai Dusun"
+    },
+    {
+      "id": "rapat-261220",
+      "file": "data/notulen/rapat-261220.json",
+      "tanggal": "20 Des 2026",
+      "judul": "Rapat Persiapan",
+      "lokasi": "Titik Kumpul Balai Dusun"
+    }  
+]
+}

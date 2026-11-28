@@ -1,0 +1,14 @@
+sites-karuna-ngencek/
+├── index.html                   <-- Kerangka utama (Navbar + wadah <main> + Footer)
+├── pages/                       <-- Kumpulan file HTML yang Anda edit-edit
+│   ├── beranda.html
+│   ├── profil.html
+│   ├── program-kegiatan.html
+│   ├── dokumentasi.html
+│   └── kontak-aspirasi.html
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js                   <-- Otomatis memanggil isi folder pages/
+└── assets/
+    └── img/

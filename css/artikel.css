@@ -1,0 +1,126 @@
+/* WADAH BACAAN ARTIKEL & NOTULEN (ALA MOJOK) */
+.artikel-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 8px 48px 8px;
+  color: var(--text-dark);
+}
+
+.artikel-nav-top {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.artikel-nav-top a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.artikel-nav-top a.link-sekunder {
+  color: var(--text-muted);
+}
+
+.artikel-nav-top a:hover {
+  text-decoration: underline;
+}
+
+.artikel-kategori {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: #DBEAFE;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.artikel-judul {
+  margin: 0 0 12px 0;
+  font-size: 30px;
+  line-height: 1.28;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.artikel-meta {
+  margin: 0 0 22px 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+}
+
+.artikel-cover {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 26px;
+  border: 1px solid var(--border);
+}
+
+/* ISI TULISAN / ESAI / NOTULEN */
+.artikel-isi {
+  font-size: 17px;
+  line-height: 1.85;
+  color: #1E293B;
+}
+
+.artikel-isi p {
+  margin-bottom: 20px;
+}
+
+.artikel-isi h2,
+.artikel-isi h3 {
+  margin: 28px 0 12px 0;
+  color: var(--primary);
+  line-height: 1.35;
+}
+
+.artikel-isi ul,
+.artikel-isi ol {
+  margin: 0 0 20px 24px;
+}
+
+.artikel-isi li {
+  margin-bottom: 8px;
+}
+
+/* KOTAK POIN KEPUTUSAN (KHUSUS NOTULEN RAPAT) */
+.notulen-box {
+  background: #FFFFFF;
+  border-left: 4px solid var(--accent);
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  border-radius: 0 10px 10px 0;
+  padding: 18px 20px;
+  margin: 24px 0;
+}
+
+.notulen-box h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.artikel-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 36px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}

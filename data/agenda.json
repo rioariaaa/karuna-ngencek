@@ -1,0 +1,40 @@
+{
+  "agenda_terdekat": [
+    {
+      "tanggal_angka": "21",
+      "bulan": "DES",
+      "judul": "Rapat Panitia Kegiatan Malam Tahun Baru",
+      "lokasi": "ahhuhuiik",
+      "waktu": "19.30 WIB - Selesai",
+      "notulen_json": "",
+      "aksen": "oranye"
+    },
+    {
+      "tanggal_angka": "20",
+      "bulan": "DES",
+      "judul": "Rapat Persiapan Kegiatan Malam Tahun Baru",
+      "lokasi": "Balai Dusun Ngencek",
+      "waktu": "19.30 WIB - Selesai",
+      "notulen_json": "data/notulen/rapat-261220.json",
+      "aksen": "biru"
+    },
+    {
+      "tanggal_angka": "14",
+      "bulan": "DES",
+      "judul": "Kerja Bakti Bersih Lingkungan & Saluran Air",
+      "lokasi": "Titik Kumpul Balai Dusun",
+      "waktu": "07.00 WIB",
+      "notulen_json": "data/notulen/rapat-261214.json",
+      "aksen": "biru"
+    },
+    {
+      "tanggal_angka": "05",
+      "bulan": "DES",
+      "judul": "Rapat Rutin & Evaluasi Akhir Tahun",
+      "lokasi": "Balai Dusun Ngencek",
+      "waktu": "19.30 WIB - Selesai",
+      "notulen_json": "data/notulen/rapat-261205.json",
+      "aksen": "biru"
+    }
+  ]
+}

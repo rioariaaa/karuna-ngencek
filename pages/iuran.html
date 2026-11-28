@@ -1,0 +1,77 @@
+<section class="iuran-section">
+  <div class="page-header">
+    <span class="badge-top">Rekap Harian</span>
+    <h1>Iuran Pengajian Dusun</h1>
+    <p id="iuran-meta">Memuat data iuran...</p>
+  </div>
+
+  <!-- Kartu Ringkasan -->
+  <div class="iuran-summary" id="iuran-summary">
+    <div class="summary-card">
+      <span class="summary-label">Total Warga</span>
+      <strong class="summary-value" id="stat-total">-</strong>
+    </div>
+    <div class="summary-card">
+      <span class="summary-label">Sudah Bayar</span>
+      <strong class="summary-value" id="stat-sudah">-</strong>
+      <small class="summary-sub" id="stat-terkumpul">-</small>
+    </div>
+    <div class="summary-card">
+      <span class="summary-label">Belum Bayar</span>
+      <strong class="summary-value" id="stat-belum">-</strong>
+      <small class="summary-sub" id="stat-sisa">-</small>
+    </div>
+    <div class="summary-card">
+      <span class="summary-label">Capaian</span>
+      <strong class="summary-value" id="stat-persen">-</strong>
+    </div>
+  </div>
+
+  <!-- Filter RT, Status & Pencarian -->
+  <div class="iuran-controls">
+    <div class="filter-group" id="rt-filters" role="group" aria-label="Filter RT">
+      <button type="button" class="filter-btn active" data-rt="ALL">Semua RT</button>
+      <button type="button" class="filter-btn" data-rt="RT 11">RT 11</button>
+      <button type="button" class="filter-btn" data-rt="RT 12">RT 12</button>
+      <button type="button" class="filter-btn" data-rt="RT 13">RT 13</button>
+      <button type="button" class="filter-btn" data-rt="RT 14">RT 14</button>
+    </div>
+
+    <div class="filter-row">
+      <div class="filter-group" id="status-filters" role="group" aria-label="Filter Status">
+        <button type="button" class="filter-btn active" data-status="all">Semua</button>
+        <button type="button" class="filter-btn" data-status="sudah">Sudah</button>
+        <button type="button" class="filter-btn" data-status="belum">Belum</button>
+      </div>
+
+      <input
+        type="search"
+        id="iuran-search"
+        class="iuran-search"
+        placeholder="Cari ID (11-01) atau nama..."
+        autocomplete="off"
+      />
+    </div>
+  </div>
+
+  <!-- Tabel Data Warga -->
+  <div class="table-wrap">
+    <table class="iuran-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nama</th>
+          <th>RT</th>
+          <th>Kat</th>
+          <th>Nominal</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="iuran-tbody">
+        <tr>
+          <td colspan="6">Memuat daftar warga...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
