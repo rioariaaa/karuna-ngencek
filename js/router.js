@@ -71,3 +71,25 @@ document.addEventListener("DOMContentLoaded", () => {
   const initialPage = window.location.hash.replace("#", "") || "beranda";
   loadPage(initialPage);
 });
+
+document.addEventListener("click", (e) => {
+  const toggleBtn = e.target.closest(".menu-toggle");
+  const navbar = e.target.closest(".navbar");
+  const navLinks = document.querySelector(".nav-links");
+  const activeToggle = document.querySelector(".menu-toggle");
+
+  if (!navLinks || !activeToggle) return;
+
+  if (toggleBtn) {
+    const isOpen = navLinks.classList.toggle("is-open");
+    activeToggle.classList.toggle("is-open", isOpen);
+    activeToggle.setAttribute("aria-expanded", String(isOpen));
+    return;
+  }
+
+  if (e.target.closest(".nav-links a") || !navbar) {
+    navLinks.classList.remove("is-open");
+    activeToggle.classList.remove("is-open");
+    activeToggle.setAttribute("aria-expanded", "false");
+  }
+});

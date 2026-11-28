@@ -10,16 +10,23 @@
   <script src="js/agenda.js" defer></script>
   <script src="js/artikel.js" defer></script>
   <script src="js/notulen.js" defer></script>
-  <script src="js/router.js" defer></script>  
+  <script src="js/router.js" defer></script>
   <link rel="icon" type="image/png" href="assets/img/logo.png">
 </head>
 <body>
-  
 
   <!-- NAVBAR -->
   <nav class="navbar">
     <div class="nav-container">
       <a href="#beranda" class="brand" data-page="beranda">Karang Taruna Ngencek</a>
+
+      <!-- Tombol Hamburger (muncul di HP) -->
+      <button type="button" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
       <ul class="nav-links">
         <li><a href="#beranda" data-page="beranda" class="active">Beranda</a></li>
         <li><a href="#profil" data-page="profil">Profil</a></li>
