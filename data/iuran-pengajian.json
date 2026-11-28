@@ -193,7 +193,7 @@
       "nama": "Hadi",
       "rt": "RT 13",
       "kategori": "B",
-      "status": "sudah"
+      "status": "belum"
     },
     {
       "id": "13-02",
@@ -214,21 +214,21 @@
       "nama": "Hendra",
       "rt": "RT 13",
       "kategori": "A",
-      "status": "sudah"
+      "status": "belum"
     },
     {
       "id": "13-05",
       "nama": "Kiki",
       "rt": "RT 13",
       "kategori": "B",
-      "status": "sudah"
+      "status": "belum"
     },
     {
       "id": "13-06",
       "nama": "Bambang",
       "rt": "RT 13",
       "kategori": "B",
-      "status": "sudah"
+      "status": "belum"
     },
     {
       "id": "13-07",
@@ -256,7 +256,7 @@
       "nama": "Fitri",
       "rt": "RT 13",
       "kategori": "B",
-      "status": "sudah"
+      "status": "belum"
     },
     {
       "id": "13-11",
