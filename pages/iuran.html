@@ -1,29 +1,50 @@
 <section class="iuran-section">
-  <div class="page-header">
-    <span class="badge-top">Rekap Harian</span>
-    <h1>Iuran Pengajian Dusun</h1>
-    <p id="iuran-meta">Memuat data iuran...</p>
+  <!-- Header Halaman Iuran -->
+  <div class="iuran-header-card">
+    <div>
+      <h1 class="iuran-page-title">Iuran Pengajian Dusun</h1>
+      <p class="iuran-meta-text" id="iuran-meta">Memuat data iuran...</p>
+    </div>
   </div>
 
-  <!-- Kartu Ringkasan -->
+  <!-- Kartu Ringkasan (KPI) -->
   <div class="iuran-summary" id="iuran-summary">
     <div class="summary-card">
-      <span class="summary-label">Total Warga</span>
-      <strong class="summary-value" id="stat-total">-</strong>
+      <div class="summary-top">
+        <span class="summary-label">Total Warga</span>
+        <span class="summary-icon is-neutral" aria-hidden="true">👥</span>
+      </div>
+      <strong class="summary-value tabular-nums" id="stat-total">-</strong>
+      <small class="summary-sub tabular-nums" id="stat-target">Target iuran dusun</small>
     </div>
+
     <div class="summary-card">
-      <span class="summary-label">Sudah Bayar</span>
-      <strong class="summary-value" id="stat-sudah">-</strong>
-      <small class="summary-sub" id="stat-terkumpul">-</small>
+      <div class="summary-top">
+        <span class="summary-label">Sudah Bayar</span>
+        <span class="summary-icon is-success" aria-hidden="true">✓</span>
+      </div>
+      <strong class="summary-value is-success tabular-nums" id="stat-sudah">-</strong>
+      <small class="summary-sub is-success tabular-nums" id="stat-terkumpul">-</small>
     </div>
+
     <div class="summary-card">
-      <span class="summary-label">Belum Bayar</span>
-      <strong class="summary-value" id="stat-belum">-</strong>
-      <small class="summary-sub" id="stat-sisa">-</small>
+      <div class="summary-top">
+        <span class="summary-label">Belum Bayar</span>
+        <span class="summary-icon is-warning" aria-hidden="true">⏱</span>
+      </div>
+      <strong class="summary-value is-warning tabular-nums" id="stat-belum">-</strong>
+      <small class="summary-sub is-warning tabular-nums" id="stat-sisa">-</small>
     </div>
+
     <div class="summary-card">
-      <span class="summary-label">Capaian</span>
-      <strong class="summary-value" id="stat-persen">-</strong>
+      <div class="summary-top">
+        <span class="summary-label">Capaian</span>
+        <span class="summary-icon is-info" aria-hidden="true">📊</span>
+      </div>
+      <strong class="summary-value tabular-nums" id="stat-persen">-</strong>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="stat-progress-bar"></div>
+      </div>
     </div>
   </div>
 
@@ -37,32 +58,30 @@
       <button type="button" class="filter-btn" data-rt="RT 14">RT 14</button>
     </div>
 
-    <div class="filter-row">
-      <div class="filter-group" id="status-filters" role="group" aria-label="Filter Status">
-        <button type="button" class="filter-btn active" data-status="all">Semua</button>
-        <button type="button" class="filter-btn" data-status="sudah">Sudah</button>
-        <button type="button" class="filter-btn" data-status="belum">Belum</button>
-      </div>
-
-      <input
-        type="search"
-        id="iuran-search"
-        class="iuran-search"
-        placeholder="Cari ID (11-01) atau nama..."
-        autocomplete="off"
-      />
+    <div class="filter-group" id="status-filters" role="group" aria-label="Filter Status">
+      <button type="button" class="filter-btn active" data-status="all">Semua</button>
+      <button type="button" class="filter-btn" data-status="sudah">Sudah</button>
+      <button type="button" class="filter-btn" data-status="belum">Belum</button>
     </div>
+
+    <input
+      type="search"
+      id="iuran-search"
+      class="iuran-search"
+      placeholder="Cari ID (11-01) atau nama..."
+      autocomplete="off"
+    />
   </div>
 
   <!-- Tabel Data Warga -->
-  <div class="table-wrap">
+  <div class="table-wrap" id="tableWrap">
     <table class="iuran-table">
       <thead>
         <tr>
           <th>ID</th>
           <th>Nama</th>
           <th>RT</th>
-          <th>Kat</th>
+          <th>Kategori</th>
           <th>Nominal</th>
           <th>Status</th>
         </tr>

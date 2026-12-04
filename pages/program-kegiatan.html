@@ -1,43 +1,77 @@
-<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #1E293B; max-width: 1100px; margin: 0 auto; padding: 10px;">
+<section class="kegiatan-v2-wrap">
+  <!-- SECTION 1: AGENDA KEGIATAN TERDEKAT -->
+  <div class="v2-section">
+    <div class="v2-section-header">
+      <div>
+        <div class="v2-eyebrow">Jadwal Mendatang</div>
+        <h2 class="v2-section-title">
+          <span>📅</span> Agenda Kegiatan Terdekat
+        </h2>
+        <p class="v2-section-subtitle">Jadwal resmi kegiatan pemuda dan warga Dusun Ngencek.</p>
+      </div>
+    </div>
 
-<section class="container">
-  <!-- Bagian 1: Agenda Terdekat (diisi otomatis oleh JS) -->
-  <h2>📅 Agenda Kegiatan Terdekat</h2>
-  <div id="wadah-agenda">
-    <p class="date">Memuat agenda kegiatan...</p>
+    <div id="wadah-agenda" class="v2-agenda-grid">
+      <div class="v2-skeleton-card" aria-hidden="true">
+        <div class="v2-sk-box"></div>
+        <div class="v2-sk-lines">
+          <div class="v2-sk-line w-40"></div>
+          <div class="v2-sk-line w-85"></div>
+          <div class="v2-sk-line w-65"></div>
+        </div>
+      </div>
+      <div class="v2-skeleton-card" aria-hidden="true">
+        <div class="v2-sk-box"></div>
+        <div class="v2-sk-lines">
+          <div class="v2-sk-line w-40"></div>
+          <div class="v2-sk-line w-85"></div>
+          <div class="v2-sk-line w-65"></div>
+        </div>
+      </div>
+      <div class="v2-skeleton-card" aria-hidden="true">
+        <div class="v2-sk-box"></div>
+        <div class="v2-sk-lines">
+          <div class="v2-sk-line w-40"></div>
+          <div class="v2-sk-line w-85"></div>
+          <div class="v2-sk-line w-65"></div>
+        </div>
+      </div>
+    </div>
   </div>
 
-
-<!-- Bagian 2: Catatan & Dokumentasi Kegiatan -->
-  <h2 style="color: #1E3A8A; font-size: 22px; margin-bottom: 15px;">📸 Catatan &amp; Dokumentasi Kegiatan</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-
-    <article style="border: 1px solid #E2E8F0; border-radius: 10px; overflow: hidden; background: white; box-shadow: 0 2px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
-      <img src="assets/img/hut-ri-81.jpg" alt="Rapat Rutin & Evaluasi Akhir Tahun" style="width: 100%; height: 170px; object-fit: cover;">
-      <div style="padding: 16px; display: flex; flex-direction: column; flex: 1;">
-        <span style="font-size: 11px; font-weight: bold; color: #1E3A8A; text-transform: uppercase; margin-bottom: 4px;">Berita Acara</span>
-        <h3 style="margin: 0 0 8px 0; font-size: 17px; color: #0F172A;">Rapat Rutin &amp; Evaluasi Akhir Tahun</h3>
-        <p style="margin: 0 0 14px 0; font-size: 13px; color: #64748B; line-height: 1.55; min-height: 40px;">
-          Rekap program kerja sepanjang tahun, evaluasi kendala lapangan, serta pemantapan agenda penutup tahun.
-        </p>
-        <a href="#baca-artikel" data-page="baca-artikel" data-artikel="rapat-evaluasi" style="margin-top: auto; align-self: flex-start; display: inline-block; background: #1E3A8A; color: white; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: bold;">
-          Baca Catatan &rarr;
-        </a>
+  <!-- SECTION 2: CATATAN & DOKUMENTASI KEGIATAN -->
+  <div class="v2-section">
+    <div class="v2-section-header">
+      <div>
+        <div class="v2-eyebrow">Arsip &amp; Transparansi</div>
+        <h2 class="v2-section-title">
+          <span>📸</span> Catatan &amp; Dokumentasi Kegiatan
+        </h2>
+        <p class="v2-section-subtitle">Rekap berita acara rapat dan dokumentasi lapangan warga.</p>
       </div>
-    </article>
 
-    <article style="border: 1px solid #E2E8F0; border-radius: 10px; overflow: hidden; background: white; box-shadow: 0 2px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
-      <img src="assets/img/05-des-bersih-dusun.jpg" alt="Kerja Bakti Bersih Lingkungan & Saluran Air" style="width: 100%; height: 170px; object-fit: cover;">
-      <div style="padding: 16px; display: flex; flex-direction: column; flex: 1;">
-        <span style="font-size: 11px; font-weight: bold; color: #0F766E; text-transform: uppercase; margin-bottom: 4px;">Catatan Lapangan</span>
-        <h3 style="margin: 0 0 8px 0; font-size: 17px; color: #0F172A;">Kerja Bakti Bersih Lingkungan &amp; Saluran Air</h3>
-        <p style="margin: 0 0 14px 0; font-size: 13px; color: #64748B; line-height: 1.55; min-height: 40px;">
-          Pemuda dan warga turun bersama menyisir saluran air serta fasilitas umum sebelum musim hujan.
-        </p>
-        <a href="#baca-artikel" data-page="baca-artikel" data-artikel="kerja-bakti" style="margin-top: auto; align-self: flex-start; display: inline-block; background: #1E3A8A; color: white; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: bold;">
-          Baca Catatan &rarr;
-        </a>
+      <div class="v2-filter-tabs" role="tablist" aria-label="Filter kategori dokumentasi">
+        <button type="button" class="v2-tab-btn active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+        <button type="button" class="v2-tab-btn" data-filter="Berita Acara" role="tab" aria-selected="false">Berita Acara</button>
+        <button type="button" class="v2-tab-btn" data-filter="Catatan Lapangan" role="tab" aria-selected="false">Catatan Lapangan</button>
+        <button type="button" class="v2-tab-btn" data-filter="Sosial & Budaya" role="tab" aria-selected="false">Sosial &amp; Budaya</button>
       </div>
-    </article>
+    </div>
 
+    <div id="doc-container" class="v2-doc-grid"></div>
   </div>
+
+  <!-- SLIDE-OVER DRAWER UNTUK BACA CATATAN -->
+  <div id="v2-drawer-backdrop" class="v2-drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="v2-drawer-title">
+    <div class="v2-drawer-panel">
+      <div class="v2-drawer-header">
+        <span id="v2-drawer-category" class="v2-eyebrow" style="margin:0;">Berita Acara</span>
+        <button type="button" id="v2-drawer-close" class="v2-drawer-close" aria-label="Tutup panel">&times;</button>
+      </div>
+      <div class="v2-drawer-body" id="v2-drawer-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="v2-toast" class="v2-toast" role="status" aria-live="polite"></div>
+</section>

@@ -1,0 +1,37 @@
+{
+  "dokumentasi": [
+    {
+      "id": "doc-1",
+      "category": "Berita Acara",
+      "badgeClass": "berita",
+      "date": "17 Agustus 2026",
+      "location": "Balai Dusun Ngencek",
+      "image": "assets/img/hut-ri-81.jpg",
+      "title": "Rapat Rutin & Evaluasi Akhir Tahun",
+      "excerpt": "Rekap program kerja sepanjang tahun, evaluasi kendala lapangan, serta pemantapan agenda penutup tahun.",
+      "content": "<p>Rapat rutin pengurus dan anggota Karang Taruna Dusun Ngencek telah dilaksanakan sebagai forum evaluasi bersama atas seluruh rangkaian kegiatan yang berjalan sepanjang tahun.</p><h4>Poin Utama Pembahasan:</h4><ul><li><strong>Evaluasi Kepanitiaan HUT RI ke-81:</strong> Seluruh rangkaian lomba warga dan malam tirakatan berjalan tertib dengan partisipasi aktif dari seluruh RT.</li><li><strong>Transparansi Kas &amp; Iuran Pengajian:</strong> Tingkat ketertiban iuran bulanan warga meningkat dibanding semester sebelumnya.</li><li><strong>Pemantapan Agenda Penutup Tahun:</strong> Fokus kegiatan akhir tahun diarahkan pada kerja bakti antisipasi musim hujan dan pengajian rutin.</li></ul><p>Seluruh notulensi rapat telah disepakati bersama oleh ketua RT setempat dan pengurus Karang Taruna sebagai acuan program kerja periode berikutnya.</p>"
+    },
+    {
+      "id": "doc-2",
+      "category": "Catatan Lapangan",
+      "badgeClass": "lapangan",
+      "date": "05 Desember 2026",
+      "location": "Wilayah RT 01 – RT 04 Ngencek",
+      "image": "assets/img/05-des-bersih-dusun.jpg",
+      "title": "Kerja Bakti Bersih Lingkungan & Saluran Air",
+      "excerpt": "Pemuda dan warga turun bersama menyisir saluran air serta fasilitas umum sebelum musim hujan.",
+      "content": "<p>Dalam rangka menjaga kebersihan lingkungan sekaligus mencegah genangan air saat curah hujan tinggi, pemuda Karang Taruna bersama warga Dusun Ngencek melaksanakan kerja bakti massal.</p><h4>Sasaran Kegiatan Lapangan:</h4><ul><li><strong>Normalisasi Drainase:</strong> Pembersihan endapan lumpur, sampah daun, dan ranting di sepanjang selokan utama dusun.</li><li><strong>Perapihan Area Fasilitas Umum:</strong> Pemangkasan dahan pohon yang terlalu rendah di sekitar jalan utama dan halaman balai dusun.</li><li><strong>Sinergi Antar-RT:</strong> Pembagian tim kerja secara merata di tiap titik rawan sumbatan air agar pekerjaan selesai tepat waktu.</li></ul><p>Terima kasih kepada seluruh warga yang turut hadir serta ibu-ibu warga yang telah menyiapkan konsumsi gotong royong.</p>"
+    },
+    {
+      "id": "doc-1796202298350",
+      "category": "Catatan Lapangan",
+      "badgeClass": "lapangan",
+      "date": "01 Desember",
+      "location": "Gumuk",
+      "image": "assets/img/kucing.png",
+      "title": "pasang tiang pancang",
+      "excerpt": "mana aku tau aku aja ga berangkat",
+      "content": "isinya apa coba\naku udah bingung kalo gini cara maine\naku juga meh ga berangkat kok"
+    }
+  ]
+}
